@@ -65,4 +65,4 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ## Author
-Developed by kanghosung
+Developed by [kanghosung](https://github.com/kanghosung1)
